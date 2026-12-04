@@ -1,6 +1,6 @@
 # Release Information
 
-- **Version**: 1.0.0
+- **Version**: 1.0.1
 
 - **Certified**: Yes
 
@@ -9,6 +9,8 @@
 - **Compatibility**: 8.0.0 and later
 
 - **Applicable**: Threat Intel Management Solution Pack
+
+- [Release Notes](./release_notes.md)
 
 # Overview
 
